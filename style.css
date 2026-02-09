@@ -1,0 +1,256 @@
+/*
+*	Σχεδιασμός & Ανάπτυξη Ιστοτόπων
+*	Τομέας Πληροφορικής - ΒΠΛ
+*
+*	Κανόνες css για τον ιστότοπο της Δαδιάς
+*/
+
+body {
+	background-image:url(images/bg.jpg);
+	font-family:"Trebuche MS",sans-serif;
+	font-size:15px;
+	margin:0;
+}
+
+#main {
+	display:grid;
+	grid-template-columns: auto 260px 700px auto;
+	grid-template-areas:
+	". l r ."
+	". h h ."
+	". m c ."
+	". f f ."
+	;
+
+}
+
+#headerMenu {
+	grid-area:h;
+	background: linear-gradient (#ee8800, #FFEE00);
+	box-shadow:0 8px 10px #BB9966;
+	border-bottom:1px solid #EE8800;
+	position:sticky;
+	top:0;
+}
+
+#headerMenu ul {
+	float:right;
+	margin:0;
+}
+
+#headerMenu li {
+		display:inline-block;
+		padding:12px 15px;
+		border-left:2px solid #575757;
+		
+}
+
+#headerMenu li a {
+	color:#805000;
+	text-decoration:none;
+}
+
+#headerMenu li a:hover {
+		color:#006000;
+		text-decoration:underline overline;	
+}
+
+#headerLeft {
+	grid-area:l;
+	background-color:#ee8800;
+	height:300px;
+	display: flex;
+	align-items:center; /* κάθετη στοίχιση */
+	justify-content:center; /* οριζόντια στοίχιση */
+}
+
+#headerRight {
+	grid-area:r;
+	background-color:#ee8800;
+	padding-top:5px;
+	padding-right:5px;
+}
+
+#headbg {
+		background-image: url(images/head_bg.jpg);
+		height:295px;
+		border-radius:40px;
+		background-size:cover;
+		background-position:center;	
+}
+
+#headline {
+	height:70px;
+	background-color:#ee8800;
+	opacity:0.4;
+	position:relative;
+	top:230px;
+	border-top:4px groove #993300;
+}
+
+#headerRight h1{
+	margin:0;
+	text-align:center;
+	color:#221100;
+	font-size:22px;
+	font-style:italic;
+	text-shadow:2px 2px 3px #ffff80;
+	position:relative;
+	top:180px;
+}
+
+#menu {
+	grid-area:m;
+	background-color:white;
+	background-image:url(images/bg_grass.png);
+	background-repeat:repeat-x;
+	background-position:bottom;
+	padding:0 0 25px 0;
+}
+
+#menu ul {
+	width:180px;
+	margin: 10px auto;
+	padding: 0;
+	position: sticky;
+	top:50px;
+
+}
+
+#menu li {
+	list-style-type: none;
+	border:1px solid #ee8800;
+	text-align:center;
+	margin-bottom:7px;
+	background-color: #ffffee;
+	font-size: 16px;
+	text-shadow:1px 1px 5px rgba(255, 153, 0, 0.7);
+	border-radius:10px;
+	box-shadow:2px 2px 4px gray;
+}
+
+#menu a {
+	padding:10px 2px;
+	display:block;
+	color:#003300;
+	text-decoration:none;
+	font-weight:bold;
+}
+
+#menu a:hover {
+	color:#ff9900;
+	text-shadow:1px 1px 5px rgba (153, 153, 153,0.5);
+}
+
+#menu li:hover {
+	background-color:#ffffaa;
+	box-shadow:1px 1px 3px gray;
+}	
+	
+#menu .sel {
+	background-color:#ffcc55;
+	pointer-events:none;
+}
+
+#content {
+	grid-area:c;
+	background-color :#FFFFFF;
+	background-image:url(images/bg_grass.png);
+	background-repeat:repeat-x;
+	background-position:bottom;
+	padding:0 0 25px 0;
+	
+	
+}	
+
+#content p {
+	text-align:justify;
+	margin-right:8px;
+}	
+
+#content img {
+	float:right;
+	margin:8px;
+	border:1px solid #ee8800;
+	padding:8px;
+	background-color:#ffffcc;
+	box-shadow:5px 5px 5px #bb9966;
+	
+}
+#content h2 {
+	font-size:16px;
+	color:#332200;
+	border:1px solid #582503;
+	border-bottom:none;
+	background-color:#ffffee;
+	padding:6px 20px;
+	margin:10px 0 0 0;
+	display:inline-block;
+	border-radius:0 15px 0 0;
+	box-shadow: -1px -2px 2px 2px #f0eedd;
+}
+
+#content h2 + div {
+	border-top:1px solid #582503;
+	box-shadow:0 -3px 2px #f0eedd;
+
+}
+#content a: {
+	color:#bb4411;
+	text-decoration:none;
+	
+}
+#content a:hover {
+	color:#ff8800;
+	text-decoration:underline overlines;
+}	
+	
+#footer{
+	grid-area:f;
+	background: url (images/footer_bg.png) top repeat-x #ee8800;
+	text-align:center;
+	padding:20px 5px 5px 5px;
+	font-family:"Courier New", Courier, sans-serif;
+	font-size:12px;
+}
+
+#footer a {
+	color:#ffff33;
+	text-decoration:none;
+}
+	
+#footer a:hover {
+	color:#eaeaea;
+	text-decoration:underline;
+}
+
+fieldset {
+	border: 1px solid #cccccc;
+	background-color:#fafafa;
+	margin:15px 10px 15px 0;
+	padding:0 10px 10px 10px;
+}
+
+fieldset legend {
+	font-size:14px;
+	color:#336600;
+	border:1px solid #cccccc;
+	background-color:#ffffcc;
+	padding:5px;
+}
+
+input:focus, textarea:focus, select:focus{
+		background-color:#ffffee;
+}
+
+.button {
+	margin-left:150px;
+	height:30px;
+	min-width:100px;
+
+}
+
+.button:hover {
+	background-color:#ee8800;
+	color:#FFFFFF;
+}

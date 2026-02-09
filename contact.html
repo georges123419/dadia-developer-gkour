@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+	<meta charset="utf-8">
+	<title>Το Δάσος της Δαδιάς - Επικοινωνία</title>
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<!-- CSS -->
+	<link rel="stylesheet" type="text/css" href="style.css">  
+</head>
+
+<body>
+	<div id="main">
+		<!-- headerMenu -->
+		<div id="headerMenu">
+			<ul>
+				<li><a href="index.html">Αρχική Σελίδα</a></li>
+				<li><a href="contact.html">Επικοινωνία</a></li>
+				<li><a href="about.html">Σχετικά...</a></li>
+			</ul>
+		</div>
+		
+		<!-- header -->
+		<div id="headerLeft">
+			<a href="index.html" title="Αρχική Σελίδα"><img src="images/logo.png" alt="Αρπακτικά - Logo"></a>
+		</div>
+		<div id="headerRight">
+			<div id="headbg">
+				<div id="headline"></div>
+				<h1>Επικοινωνήστε μαζί μας</h1> 
+			</div>
+		</div>
+		
+		<!-- menu -->
+		<div id="menu">
+			<ul>
+				<li><a href="bird1.html">Βασιλαετός</a></li>
+				<li><a href="bird2.html">Κραυγαετός</a></li>
+				<li><a href="bird3.html">Μαυρόγυπας</a></li>
+				<li><a href="bird4.html">Ασπροπάρης</a></li>
+				<li><a href="bird5.html">Όρνιο</a></li>
+			</ul>
+		</div>
+		<!-- content -->
+		<div id="content">
+			<p>Για περισσότερες πληροφορίες σχετικά με τα αρπακτικά πουλιά και το Δάσος της Δαδιάς, παρακαλώ επικοινωνήστε μαζί μας συμπληρώνοντας την παρακάτω φόρμα.</p>
+			<form action="mailto:test@4epalaxd.gr" method="post" enctype="text/plain">
+				<fieldset>
+					<legend>Στοιχεία Χρήστη</legend>
+					<p>Ονοματεπώνυμο:</p>
+					<input type="text" name="guestName" size="50">
+					
+					<p>e-mail:</p>
+					<input type="email" name="email" size="50">
+				</fieldset>
+
+				<fieldset>
+					<legend>Για συγκεκριμένο αρπακτικό:</legend>
+					<p>Επιλέξτε παρακάτω:</p>
+					<select name="id" size="1">
+						<option value="0" selected="selected">- Άγνωστο -</option>
+						<option value="1">Βασιλαετός</option>
+						<option value="2">Κραυγαετός</option>
+						<option value="3">Μαυρόγυπας</option>
+						<option value="4">Ασπροπάρης</option>
+						<option value="5">Όρνιο</option>
+					</select>
+				</fieldset>
+
+				<fieldset>
+					<legend>Για μη καταχωρημένο αρπακτικό:</legend>
+					<p>Ζεί στο Δάσος Δαδιάς:
+					Όχι<input type="radio" name="liveInDadia" value="0">
+					Ναι<input type="radio" name="liveInDadia" value="1">
+					Δε γνωρίζω<input type="radio" name="liveInDadia" value="2" checked>
+					</p>
+					<p>Θα ήθελα πληροφορίες για:
+					Μορφολογία<input type="checkbox" name="info1" value="Μορφολογία"> 
+					Τροφή<input type="checkbox" name="info2" value="Τροφή">
+					Αναπαραγωγή<input type="checkbox" name="info3" value="Αναπαραγωγή">
+					Πληθυσμό<input type="checkbox" name="info4" value="Πληθυσμό">
+					Άλλο<input type="checkbox" name="info5" value="Άλλο" checked>
+					</p>
+				</fieldset>
+
+				<fieldset>
+					<legend>Περισσότερα στοιχεία - Λεπτομέρειες - Παρατηρήσεις:</legend>
+					<textarea name="details" rows="5" cols="60"></textarea>
+				</fieldset>
+
+				<p>
+					<input type="reset" name="reset" value="Καθαρισμός"  class="button">
+					<input type="submit" name="submit" value="Αποστολή" class="button">
+				</p>
+			</form>
+		</div>
+		<!-- footer -->
+		<div id="footer">
+			<p>4ο ΕΠΑΛ Αλεξ/πολης - Τάξη Β' - Μάθημα: Σχεδιασμός και Ανάπτυξη Ιστοτόπων - Ιστότοπος για εκπαιδευτικούς σκοπούς<br>Αυτή η εργασία χορηγείται με άδεια <a href="http://creativecommons.org/licenses/by-sa/3.0/deed.el" rel="license">Creative Commons Αναφορά Δημιουργού - Παρόμοια Διανομή 3.0 Μη εισαγόμενο <img src="images/80x15.png" alt="Άδεια Creative Commons" border="0"></a></p>
+		</div>
+	</div>
+</body>
+</html>
